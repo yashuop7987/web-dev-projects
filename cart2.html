@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart</title>
+</head>
+<body>
+    <h3>Cart</h3>
+    <br>
+    <button onclick="add()">Add to Cart</button>
+    <p id="value"></p>
+    <button onclick="remove()">Remove from Cart</button>
+</body>
+<script>
+    let cartObj = {
+        add:0,
+    };
+    function add(){
+     if(cartObj.add>=0)
+     {
+        cartObj.add++;
+     }    
+      localStorage.setItem(JSON.stringify(cartObj));
+      
+    }
+
+    function remove(){
+        if(cartObj.add>=0)
+    {
+        cartObj.add--;
+    }
+    localStorage.setItem(JSON.stringify(cartObj));
+       
+    }
+
+</script>
+</html>

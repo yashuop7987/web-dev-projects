@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="name" placeholder="enter fruits">
+    <button onclick="add()">add</button>
+    <br>
+    <br>
+    <button onclick="list()">view all</button>
+    <br>
+    <p id="res"></p>
+</body>
+<script>
+    let fruits =[];
+  function add(){
+const nameInput = document.getElementById("name").value;
+
+
+fruits.push(nameInput);
+console.log(fruits);
+
+};
+
+function list(){
+    fruits.sort();
+    
+    document.getElementById("res").innerText = fruits+" , ";
+};
+
+
+</script>
+</html>

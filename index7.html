@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shopping cart price calculator</title>
+</head>
+<body>
+    tshirt price $10.5 : <input type="number" placeholder="enter quantity" id="item1" max="10" min="1">
+    <br>
+    <br>
+    ball price $2.5 : <input type="number" placeholder="enter quantity" id="item2" max="10" min="1">
+    <br>
+    <br>
+    <button type="submit" onclick="final()">Order Summary</button>
+    
+    <p id="items"></p>
+    
+    <p id="ship"></p>
+    
+    <p id="total"></p> 
+    
+    <p id="est"></p>
+    <p id="tax"></p>
+</body>
+<script>
+    function final(){
+        const quantity1 = Number(document.getElementById("item1").value);
+        const quantity2 = Number(document.getElementById("item2").value);
+
+        let totalCost = (quantity1*10.5 + quantity2*2.5);
+
+        
+
+        let afterTax = +(totalCost*0.10).toFixed(2);
+        let item =quantity1+quantity2;
+        let orderTotal = +(afterTax+totalCost+4.99).toFixed(2);
+        document.getElementById("tax").innerHTML =`Order Total :  $${orderTotal}` ;
+        document.getElementById("items").innerHTML= `items (${item})  :  $${totalCost}`;
+        document.getElementById("ship").innerHTML = `Shipping & Handling Charges : $4.99`;
+        document.getElementById("total").innerHTML = `Total Before Tax :  $${(totalCost+4.99)}`;
+        document.getElementById("est").innerHTML=`Estimated Tax(10%) :  $${afterTax}`;
+    }
+</script>
+</html>

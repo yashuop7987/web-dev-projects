@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-3.7.1.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <button id="btn">click</button>
+    <p id="para">hide me</p>
+    <button id="items">show items</button>
+    <ul style="list-style: none;"> 
+        Product List
+        <li id="item1"></li>
+        <li id="item2"></li>
+        <li id="item3"></li>
+    </ul>
+
+    <input type="text" id="username" value="">
+<button id="getValueButton">Get Value</button>
+<button id="setValueButton">Set Value</button>
+<p>Current Value: <span id="displayArea"></span></p>
+</body>
+<script>
+$(document).ready(function(){
+  $("#items").click(function(){
+    $("#item1").append("pen");
+    $("#item2").append("book");
+    $("#item3").append("scale");
+  });
+});
+$(document).ready(function() {
+  $("#getValueButton").click(function() {
+    var inputValue = $("#username").val(); // Get the value
+    $("#displayArea").text(inputValue);    // Display it
+    alert("The input value is: " + inputValue);
+  });
+});
+
+$(document).ready(function() {
+  $("#setValueButton").click(function() {
+    $("#username").val("New Text Value"); // Set the value
+    $("#displayArea").text("New Text Value");
+  });
+});
+</script>
+</html>

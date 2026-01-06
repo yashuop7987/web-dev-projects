@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Celsius to Fahrenit</h1>
+    <label for="Celsius">Enter Celsius temp : </label>
+    <input type="text" name="temp" id="temp" placeholder="temperature">
+    <button onclick="convert()">Submit</button>
+    <p id="content"></p>
+</body>
+<script>
+    function convert()
+    {
+        let temp = Number(document.getElementById('temp').value);
+        let fah = (temp*9/5)+32;
+        console.log(fah);
+        document.getElementById('content').innerText= fah;
+
+    }
+</script>
+</html>

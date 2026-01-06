@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1 class="title">chai aur code</h1>
+    <h1>Cart Total</h1>
+    <p>hello jee</p>
+    <ul>
+        <li>first</li>
+        <li>second</li>
+        <li>third</li>
+    </ul>
+</body>
+<script>
+ const list = document.querySelectorAll('li');
+ console.log(list.length);
+ list[0].style.backgroundColor='green';
+ 
+ list.forEach((l)=>{
+ l.style.backgroundColor = 'red';
+ });
+
+const arr= Array.from(list);
+</script>
+</html>

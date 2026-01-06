@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>cart</h1><br>
+    <button id="decrease">-</button><span style="margin-left: 10px;" id="text">0</span><button style="margin-left: 10px;" id="increase">+</button>
+</body>
+<script>
+    
+     let counter = 0;
+    document.getElementById('increase').addEventListener('click',function(){
+        counter++;
+        if(counter===11)
+         {
+          alert('cart is full');
+          return counter=10;
+         }
+    
+         document.getElementById('text').innerHTML=counter;
+         console.log(counter);
+    });
+
+    document.getElementById('decrease').addEventListener('click',function(){
+        counter--;
+        if(counter<=0)
+         {  alert('not enough quantity');
+             return counter=0;
+         }
+          
+          document.getElementById('text').innerHTML=counter;
+          console.log(counter);
+          
+    })
+</script>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>number calculator</h1>
+    <br>
+    <br>
+    <input type="text" id="num" placeholder="enter number (e.g. 10,20,30)">
+    <br>
+    <br>
+    <button onclick="calculate()">view</button>
+    <br>
+    <br>
+    <p id="sum"></p>
+    <br>
+    <br>
+    <p id="max"></p>
+</body>
+<script>
+   function calculate(){ const input  = document.getElementById("num").value;
+    const nums = input.split(",").map(num=>Number(num.trim()));
+    const sum = nums.reduce((acc,curr)=> acc+curr,0);
+     const max = nums.reduce((acc, curr) => curr > acc ? curr : acc, nums[0]);
+    document.getElementById("sum").innerHTML = "sum is : "+sum;
+    document.getElementById("max").innerHTML = "max : "+max;
+}
+</script>
+</html>

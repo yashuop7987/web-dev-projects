@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart</title>
+</head>
+<body>
+    <button onclick="console.log(`Quantity is : ${quantity}`);">Show quantity</button>
+    <button onclick="
+    quantity++;
+    console.log(`Quantity is : ${quantity}`)">Add to cart</button>
+    <button onclick="
+    quantity+=2;
+    console.log(`Quantity is : ${quantity}`)">+2</button>
+    <button onclick="
+    quantity+=3;
+    console.log(`Quantity id : ${quantity}`)">+3</button>
+    <button onclick="
+    quantity=0;
+    console.log(`Quantity id : ${quantity}`)">reset</button>
+</body>
+<script>
+let quantity = 0;
+
+</script>
+</html>

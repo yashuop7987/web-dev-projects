@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Enter Input</h1><br>
+    <label for="">enter : </label>
+    <input type="text" id="in1">
+    <button onclick="res()">submit</button>
+    <p id="result"></p>
+</body>
+<script>
+   
+    function res()
+    { 
+         let num = Math.random();
+        let result;
+
+        num<0.5?result='heads':result='tails';
+    
+
+    const input = document.getElementById('in1').value;
+    const res = document.getElementById('result');
+    
+    if(input===result)
+    {
+        console.log('You Win!');
+        res.innerHTML='You Win!';
+
+    }else{
+        console.log('You Lose.');
+        res.innerHTML='You Lose.';
+    }
+
+    }
+</script>
+</html>

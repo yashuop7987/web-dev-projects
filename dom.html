@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn{
+         background-color: black;
+         color: white;
+         border-radius: 10px;
+         border: 1px;
+         cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    Youtube Channel : 
+    <button onclick="change()" class="btn" >Subscribe</button>
+</body>
+<script>
+    function change(){
+   const button = document.querySelector('.btn');
+   console.log(button)
+
+   if(button.innerHTML==='Subscribe')
+   {
+    button.innerHTML = 'Subscribed';
+   }else if(button.innerText==='Subscribed')
+   {
+    button.innerHTML='Unsubscribe';
+   }else if(button.innerText==='Unsubscribe')
+   {
+    button.innerHTML='Subscribe';
+   }
+    }
+</script>
+</html>

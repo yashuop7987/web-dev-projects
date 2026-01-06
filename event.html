@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button class="btn">click me</button>
+    <p id="date"></p>
+
+    <ul id="images">
+        <li><img src="zhen-yao-lWLnobA0cow-unsplash.jpg" alt=""></li>
+       <li id="lake"><img src="land-o-lakes-inc-DdcWKBbJeEI-unsplash.jpg" id="lake" alt=""></li>
+    </ul>
+</body>
+<script>
+    document.querySelector('.btn').addEventListener('click',function(){
+            document.getElementById('date').innerText = Date();
+    },false)
+
+    document.getElementById('images').addEventListener('click',function(){
+       console.log("clicked in image");
+    },true)
+    document.getElementById('lake').addEventListener('click',function(){
+        console.log("clicked on lake");
+    },true)
+</script>
+</html>

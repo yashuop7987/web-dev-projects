@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.product-card {
+  width: 260px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+  font-family: Arial, sans-serif;
+  transition: box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+}
+
+.product-title {
+  font-size: 14px;
+  color: #0f1111;
+  margin: 10px 0;
+  line-height: 1.4;
+}
+
+.product-title:hover {
+  color: #c45500;
+  cursor: pointer;
+}
+
+.rating {
+  font-size: 13px;
+  color: #f08804;
+}
+
+.rating span {
+  color: #555;
+}
+
+.price {
+  margin: 8px 0;
+}
+
+.deal-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #b12704;
+}
+
+.mrp {
+  font-size: 13px;
+  color: #565959;
+  text-decoration: line-through;
+  margin-left: 6px;
+}
+
+.add-cart {
+  width: 100%;
+  background: #ffd814;
+  border: 1px solid #fcd200;
+  padding: 8px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.add-cart:hover {
+  background: #f7ca00;
+}
+
+.active {
+  background: green;
+  color: white;
+}
+    </style>
+</head>
+<body>
+    <div class="product-card">
+  <img src="42545.jpg" alt="Product">
+  
+  <h3 class="product-title">
+    Basket Ball </h3>
+
+  <div class="rating">
+    ⭐⭐⭐⭐☆ <span>(12,345)</span>
+  </div>
+
+  <div class="price">
+    <span class="deal-price">₹999</span>
+    <span class="mrp">₹2,999</span>
+  </div>
+
+  <button class="add-cart">Add to Cart</button>
+</div>
+
+    
+</body>
+<script>
+    const box = document.querySelector(".product-card");
+
+box.classList.add("active");
+const btn = document.getElementById("add-cart");
+
+btn.addEventListener("click", () => {
+  btn.classList.toggle("active");
+});
+</script>
+</html>

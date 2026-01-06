@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>user details</h1>
+     <input type="text" id="name" placeholder="username">
+     <input type="text" id="role" placeholder="Role ">
+     <button onclick="save()">Submit</button>
+</body>
+<script defer>
+  function save(){
+  const obj = {
+        name:'',
+        role:'',
+    };
+
+    const in1 = document.getElementById("name").value;
+    const in2 = document.getElementById("role").value;
+
+    obj.name=in1;
+    obj.role=in2;
+    let s = JSON.stringify(obj);
+    console.log(typeof s);
+    localStorage.setItem('obj',s);
+  }
+</script>
+</html>
